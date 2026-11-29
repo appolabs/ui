@@ -1,6 +1,6 @@
 # @appolabs/ui
 
-React UI component library for Appo Labs, built with Radix UI primitives and Tailwind CSS. Features glassmorphism design system with full light/dark mode support.
+React UI component library for Appo, built with Radix UI primitives and Tailwind CSS. Features glassmorphism design system with full light/dark mode support.
 
 ## Installation
 
