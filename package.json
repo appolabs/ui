@@ -1,13 +1,13 @@
 {
   "name": "@appolabs/ui",
   "version": "0.1.36",
-  "description": "React UI component library for Appo Labs",
+  "description": "React component library of Appo, built on Radix UI and Tailwind CSS",
   "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/appolabs/ui.git"
   },
-  "homepage": "https://github.com/appolabs/ui#readme",
+  "homepage": "https://goappo.io",
   "bugs": {
     "url": "https://github.com/appolabs/ui/issues"
   },
